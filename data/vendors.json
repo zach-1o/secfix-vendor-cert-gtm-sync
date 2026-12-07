@@ -1,0 +1,30 @@
+[
+  {
+    "vendor": "Acme Cloud",
+    "cert": "ISO 27001",
+    "expiry": "2027-01-15",
+    "source": "https://trust.acme.example/iso",
+    "digest_updated": "2026-12-01"
+  },
+  {
+    "vendor": "Acme Cloud",
+    "cert": "ISO 27001",
+    "expiry": "2027-01-15",
+    "source": "https://trust.acme.example/iso",
+    "digest_updated": "2026-12-01"
+  },
+  {
+    "vendor": "BetaPay",
+    "cert": "SOC 2",
+    "expiry": "2026-12-20",
+    "source": "https://trust.betapay.example/soc2",
+    "digest_updated": "2026-12-05"
+  },
+  {
+    "vendor": "GammaSoft",
+    "cert": "TISAX",
+    "expiry": "2027-06-30",
+    "source": "https://trust.gamma.example/tisax",
+    "digest_updated": "2026-11-20"
+  }
+]

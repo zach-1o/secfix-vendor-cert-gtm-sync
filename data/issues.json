@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ISS-101",
+    "finding": "MFA not enforced on admin accounts",
+    "control": "Access control",
+    "corrective_action": null
+  },
+  {
+    "id": "ISS-102",
+    "finding": "Vendor data retention policy missing",
+    "control": "Data protection",
+    "corrective_action": "Draft retention policy v1"
+  }
+]
